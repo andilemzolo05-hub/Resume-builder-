@@ -1,0 +1,38 @@
+@media print {
+  body * {
+    visibility: hidden;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #resume-to-print, #resume-to-print * {
+    visibility: visible;
+  }
+  
+  #resume-to-print {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transform: scale(1) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background-color: white !important;
+  }
+
+  /* Force light theme styles for printing */
+  #resume-to-print .text-gray-800 { color: #1f2937 !important; }
+  #resume-to-print .text-gray-700 { color: #374151 !important; }
+  #resume-to-print .text-gray-600 { color: #4b5563 !important; }
+  #resume-to-print .text-primary { color: hsl(207 74% 60%) !important; }
+  #resume-to-print .bg-primary\/10 { background-color: hsla(207 74% 60% / 0.1) !important; }
+
+
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+}
